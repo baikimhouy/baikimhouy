@@ -8,8 +8,7 @@
 ```yaml
 name:      "Bai Kimhouy"
 role:      Full Stack Developer
-passion:   building things that feel as
-           good as they look ✨
+passion:   Art ✨
 currently:
   - learning something new every day
   - chasing pixel-perfect UIs
